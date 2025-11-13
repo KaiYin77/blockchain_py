@@ -1,3 +1,5 @@
 chaindata
 __pycache__
 .DS_Store
+bitcoin_chaindata
+wallets
