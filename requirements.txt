@@ -1,0 +1,4 @@
+# Bitcoin Prototype Dependencies
+ecdsa==0.19.1
+flask==2.3.3
+requests==2.31.0
